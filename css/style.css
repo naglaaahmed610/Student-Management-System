@@ -1,0 +1,73 @@
+body {
+    background-color: #f2f0ed !important;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background-color: #202124 !important;
+    color: #ffffff !important;
+}
+
+header h1,
+header p {
+    color: #ffffff !important;
+}
+
+.card {
+    background-color: #ffffff !important;
+    border: none !important;
+    border-radius: 12px;
+}
+
+h2, h3 {
+    color: #202124 !important;
+}
+
+.form-control {
+    border: 1px solid #d6d0c7 !important;
+    border-radius: 8px;
+}
+
+.form-control:focus {
+    border-color: #f07824 !important;
+    box-shadow: 0 0 0 0.2rem rgba(240, 120, 36, 0.18) !important;
+}
+
+.btn-primary {
+    background-color: #e66b1e !important;
+    border-color: #e66b1e !important;
+}
+
+.btn-primary:hover {
+    background-color: #bd5010 !important;
+}
+
+.btn-success {
+    background-color: #b58a2a !important;
+    border-color: #b58a2a !important;
+}
+
+.btn-success:hover {
+    background-color: #927020 !important;
+}
+
+.student-item {
+    background-color: #fff1e5 !important;
+    border-right: 4px solid #e66b1e !important;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+}
+
+.report-item {
+    background-color: #f8f0d9 !important;
+    border-right: 4px solid #b58a2a !important;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+}
+
+#errorBox {
+    color: #c0392b !important;
+    font-weight: bold;
+}
